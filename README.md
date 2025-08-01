@@ -4,27 +4,25 @@
 
 This Flutter workout app follows a layered Clean Architecture approach, promoting clear separation of concerns and maintainability:
 
-lib/
+data/                  Data layer: models and local storage implementation
 
-data/                 # Data layer: models and local storage implementation
+models/            Plain Dart models: Workout, Exercise, WorkoutSet
 
-models/           # Plain Dart models: Workout, Exercise, WorkoutSet
+repositories/      Repository implementations using shared_preferences
 
-repositories/     # Repository implementations using shared_preferences
+domain/                Business logic layer
 
-domain/               # Business logic layer
+bloc/              BLoC classes handling app state and events
 
-bloc/             # BLoC classes handling app state and events
+presentation/          UI layer
 
-presentation/         # UI layer
+screens/           Top-level UI screens (Workout List, Edit Workout)
 
-screens/          # Top-level UI screens (Workout List, Edit Workout)
+widgets/           Reusable UI components
 
-widgets/          # Reusable UI components
+styles/            Centralized styling (colors, text styles)
 
-styles/           # Centralized styling (colors, text styles)
-
-utils/                # Helper functions and constants
+utils/                 Helper functions and constants
 
 
 # State Management
